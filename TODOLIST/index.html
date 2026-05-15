@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskMaster | Professional To-Do</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Upgraded Google Font for the premium aesthetic -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1>My Tasks</h1>
+            <p id="date-display"></p>
+        </header>
+
+        <form id="todo-form">
+            <div class="input-group">
+                <input type="text" id="todo-input" placeholder="Add a new task..." required maxlength="50">
+                <button type="submit" id="add-btn">Add</button>
+            </div>
+        </form>
+
+        <ul id="todo-list">
+            <!-- Tasks will be injected here by JavaScript -->
+        </ul>
+
+        <div class="stats">
+            <span id="items-left">0 items left</span>
+            <button id="clear-completed">Clear Completed</button>
+        </div>
+
+        <!-- Theme Toggle Section -->
+        <div class="theme-toggle-container">
+            <button id="theme-btn">🌙 Dark Mode</button>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
